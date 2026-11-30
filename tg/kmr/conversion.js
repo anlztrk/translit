@@ -183,7 +183,7 @@ function latcyr() {
 		.replace(/h/g, "ҳ")
 		.replace(/i/g, "и")
 		.replace(/î/g, "ӣ")
-		.replace(/j/g, "ҷ")
+		.replace(/c/g, "ҷ")
 		.replace(/k/g, "к")
 		.replace(/l/g, "л")
 		.replace(/m/g, "м")
