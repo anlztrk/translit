@@ -36,12 +36,12 @@ function cyrlat() {
 		.replace(/Ş/g, "Sh")
 		.replace(/ş/g, "sh")
 
-		.replace(/(\p{Lu})[CÇ]/ug, "$1CH")
-		.replace(/(\p{Lu})(\p{Lu}) [CÇ]/ug, "$1$2 CH")
-		.replace(/[CÇ] (\p{Lu})(\p{Lu})/ug, "CH $1$2")
-		.replace(/[CÇ](\p{Lu})/ug, "CH$1")
-		.replace(/[CÇ]/g, "Ch")
-		.replace(/[cç]/g, "ch")
+		.replace(/(\p{Lu})Ç/ug, "$1CH")
+		.replace(/(\p{Lu})(\p{Lu}) Ç/ug, "$1$2 CH")
+		.replace(/Ç (\p{Lu})(\p{Lu})/ug, "CH $1$2")
+		.replace(/Ç(\p{Lu})/ug, "CH$1")
+		.replace(/Ç/g, "Ch")
+		.replace(/ç/g, "ch")
 
 		.replace(/ö/g, "oʻ")
 		.replace(/Ö/g, "Oʻ")
