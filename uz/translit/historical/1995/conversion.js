@@ -29,11 +29,19 @@ function cyrlat() {
 		.replace(/Sh/g, "Sʼh")
 		.replace(/SH/g, "SʼH")
 
-		.replace(/ş/g, "sh")
+		.replace(/(\p{Lu})Ş/ug, "$1SH")
+		.replace(/(\p{Lu})(\p{Lu}) Ş/ug, "$1$2 SH")
+		.replace(/Ş (\p{Lu})(\p{Lu})/ug, "SH $1$2")
+		.replace(/Ş(\p{Lu})/ug, "SH$1")
 		.replace(/Ş/g, "Sh")
+		.replace(/ş/g, "sh")
 
-		.replace(/(c|ç)/g, "ch")
-		.replace(/(C|Ç)/g, "Ch")
+		.replace(/(\p{Lu})[CÇ]/ug, "$1CH")
+		.replace(/(\p{Lu})(\p{Lu}) [CÇ]/ug, "$1$2 CH")
+		.replace(/[CÇ] (\p{Lu})(\p{Lu})/ug, "CH $1$2")
+		.replace(/[CÇ](\p{Lu})/ug, "CH$1")
+		.replace(/[CÇ]/g, "Ch")
+		.replace(/[cç]/g, "ch")
 
 		.replace(/ö/g, "oʻ")
 		.replace(/Ö/g, "Oʻ")
